@@ -314,7 +314,7 @@
         2. 其它一些管理命令
         ./jmsctl.sh stop
         ./jmsctl.sh restart
-        ./jmsctl.sh backup
+        ./jmsctl.sh backup_db
         ./jmsctl.sh upgrade
         更多还有一些命令, 你可以 ./jmsctl.sh --help 来了解
 
@@ -491,7 +491,7 @@
         2. 其它一些管理命令
         ./jmsctl.sh stop
         ./jmsctl.sh restart
-        ./jmsctl.sh backup
+        ./jmsctl.sh backup_db
         ./jmsctl.sh upgrade
         更多还有一些命令, 你可以 ./jmsctl.sh --help 来了解
 
@@ -646,7 +646,7 @@
         2. 其它一些管理命令
         ./jmsctl.sh stop
         ./jmsctl.sh restart
-        ./jmsctl.sh backup
+        ./jmsctl.sh backup_db
         ./jmsctl.sh upgrade
         更多还有一些命令, 你可以 ./jmsctl.sh --help 来了解
 
